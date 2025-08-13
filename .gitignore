@@ -5,3 +5,5 @@ test_payment_update_path.sh
 test_payment_update.sh
 test_ticket_creation.sh
 *.md
+config.bat
+node_modules
